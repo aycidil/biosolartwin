@@ -1,0 +1,1423 @@
+{
+  "type": "FeatureCollection",
+  "name": "biosolartwin_scored_roofs_synthetic",
+  "metadata": {
+    "is_synthetic": true,
+    "dataset_notice": "ÖRNEK / SENTETİK DEMO VERİSİ — Gerçek kişi veya kurum gizli verisi içermez. Yerel/offline prototip doğrulaması için üretilmiştir.",
+    "crs": "EPSG:4326",
+    "climate_profile": "Istanbul_Reference_Synthetic (GHI=1490 kWh/m2/yr, Precipitation=815 mm/yr)"
+  },
+  "portfolio_summary": {
+    "is_synthetic": true,
+    "budget_limit_tl": 25000000.0,
+    "total_capex_tl": 24686520.0,
+    "budget_utilization_pct": 98.7,
+    "selected_count": 4,
+    "candidate_count": 12,
+    "class_counts": {
+      "BIOSOLAR_HYBRID": 2,
+      "STANDARD_PV": 0,
+      "EXTENSIVE_GREEN_ROOF": 2
+    },
+    "total_annual_energy_mwh": 703.5,
+    "total_biosolar_cooling_gain_mwh": 20.7,
+    "total_stormwater_retained_m3": 2998.5,
+    "total_co2_abated_tons": 321.37,
+    "total_npv_20yr_tl": -2550272.0,
+    "weighted_payback_years": 11.5,
+    "selected_building_ids": [
+      "SYN-BLD-01",
+      "SYN-BLD-05",
+      "SYN-BLD-09",
+      "SYN-BLD-10"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-01",
+        "name": "Örnek Veri Merkezi A (Sentetik)",
+        "building_type": "data_center",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 3200.0,
+        "height_m": 16.0,
+        "slope_deg": 2.0,
+        "azimuth_deg": 180.0,
+        "obstacle_ratio": 0.16,
+        "shading_factor_3d": 0.06,
+        "structural_reserve_kg_m2": 240.0,
+        "lst_uhi_anomaly_c": 6.8,
+        "recommended_class": "BIOSOLAR_HYBRID",
+        "recommended_label_tr": "Biyosolar Hibrit (Yeşil Çatı + GES)",
+        "priority_score": 73.63,
+        "guardrail_triggered": false,
+        "guardrail_note_tr": "Tüm 3B geometri ve statik yük ön-eleme kriterleri sağlandı.",
+        "xai_contributions_pct": {
+          "solar_synergy": 23.4,
+          "thermal_uhi": 34.8,
+          "stormwater": 26.1,
+          "financial_roi": 15.7
+        },
+        "explanation_tr": "+6.8 °C yüzey ısı adası anomalisi ve yüksek soğutma talebi nedeniyle biyosolar katman hücre sıcaklığını 7.4 °C düşürerek PV üretimini +%3.4 (+13.9 MWh/yıl) artırıyor ve yılda 1227 m³ yağmur suyu tutuyor.",
+        "usable_veg_area_m2": 2688.0,
+        "usable_pv_area_m2": 1830.8,
+        "installed_kwp": 393.6,
+        "cell_temp_std_c": 56.37,
+        "cell_temp_bio_c": 48.99,
+        "biosolar_temp_drop_c": 7.38,
+        "annual_pv_std_mwh": 410.48,
+        "annual_pv_bio_mwh": 424.34,
+        "biosolar_cooling_gain_mwh": 13.86,
+        "biosolar_cooling_gain_pct": 3.38,
+        "hvac_thermal_savings_mwh_eq": 33.48,
+        "stormwater_retained_m3": 1226.8,
+        "selected_capex_tl": 13369527.0,
+        "selected_annual_mwh": 457.82,
+        "selected_extra_bio_mwh": 13.86,
+        "selected_stormwater_m3": 1226.8,
+        "selected_co2_tons": 206.28,
+        "selected_payback_years": 7.13,
+        "selected_npv_tl": 644871.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 9250100.83,
+            "annual_net_benefit_tl": 1585280.83,
+            "simple_payback_years": 5.83,
+            "npv_20yr_tl": 2591064.96
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 4972800.0,
+            "annual_net_benefit_tl": 219937.44,
+            "simple_payback_years": 22.61,
+            "npv_20yr_tl": -3329989.66
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 13369526.78,
+            "annual_net_benefit_tl": 1876230.51,
+            "simple_payback_years": 7.13,
+            "npv_20yr_tl": 644871.22
+          }
+        },
+        "in_selected_portfolio": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0192,
+              41.1068
+            ],
+            [
+              29.0204,
+              41.1068
+            ],
+            [
+              29.0204,
+              41.1075
+            ],
+            [
+              29.0192,
+              41.1075
+            ],
+            [
+              29.0192,
+              41.1068
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-02",
+        "name": "Örnek Mühendislik Fakültesi B (Sentetik)",
+        "building_type": "academic",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 2650.0,
+        "height_m": 18.0,
+        "slope_deg": 3.5,
+        "azimuth_deg": 175.0,
+        "obstacle_ratio": 0.14,
+        "shading_factor_3d": 0.09,
+        "structural_reserve_kg_m2": 185.0,
+        "lst_uhi_anomaly_c": 5.4,
+        "recommended_class": "BIOSOLAR_HYBRID",
+        "recommended_label_tr": "Biyosolar Hibrit (Yeşil Çatı + GES)",
+        "priority_score": 62.26,
+        "guardrail_triggered": false,
+        "guardrail_note_tr": "Tüm 3B geometri ve statik yük ön-eleme kriterleri sağlandı.",
+        "xai_contributions_pct": {
+          "solar_synergy": 24.6,
+          "thermal_uhi": 30.2,
+          "stormwater": 28.4,
+          "financial_roi": 16.9
+        },
+        "explanation_tr": "+5.4 °C yüzey ısı adası anomalisi ve yüksek soğutma talebi nedeniyle biyosolar katman hücre sıcaklığını 6.6 °C düşürerek PV üretimini +%3.0 (+10.0 MWh/yıl) artırıyor ve yılda 1040 m³ yağmur suyu tutuyor.",
+        "usable_veg_area_m2": 2279.0,
+        "usable_pv_area_m2": 1530.7,
+        "installed_kwp": 329.1,
+        "cell_temp_std_c": 54.64,
+        "cell_temp_bio_c": 48.03,
+        "biosolar_temp_drop_c": 6.61,
+        "annual_pv_std_mwh": 334.87,
+        "annual_pv_bio_mwh": 344.92,
+        "biosolar_cooling_gain_mwh": 10.05,
+        "biosolar_cooling_gain_pct": 3.0,
+        "hvac_thermal_savings_mwh_eq": 17.78,
+        "stormwater_retained_m3": 1040.1,
+        "selected_capex_tl": 11232965.0,
+        "selected_annual_mwh": 362.7,
+        "selected_extra_bio_mwh": 10.05,
+        "selected_stormwater_m3": 1040.1,
+        "selected_co2_tons": 163.69,
+        "selected_payback_years": 7.57,
+        "selected_npv_tl": -155958.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 7733812.99,
+            "annual_net_benefit_tl": 1290458.54,
+            "simple_payback_years": 5.99,
+            "npv_20yr_tl": 1905194.32
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 4216150.0,
+            "annual_net_benefit_tl": 139557.9,
+            "simple_payback_years": 30.21,
+            "npv_20yr_tl": -3173730.12
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 11232965.21,
+            "annual_net_benefit_tl": 1482976.23,
+            "simple_payback_years": 7.57,
+            "npv_20yr_tl": -155957.86
+          }
+        },
+        "in_selected_portfolio": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.021,
+              41.1066
+            ],
+            [
+              29.0223,
+              41.1066
+            ],
+            [
+              29.0223,
+              41.1073
+            ],
+            [
+              29.021,
+              41.1073
+            ],
+            [
+              29.021,
+              41.1066
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-03",
+        "name": "Örnek Teknokent Ar-Ge Plaza (Sentetik)",
+        "building_type": "r_and_d",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 2100.0,
+        "height_m": 24.0,
+        "slope_deg": 2.5,
+        "azimuth_deg": 185.0,
+        "obstacle_ratio": 0.18,
+        "shading_factor_3d": 0.07,
+        "structural_reserve_kg_m2": 200.0,
+        "lst_uhi_anomaly_c": 6.1,
+        "recommended_class": "BIOSOLAR_HYBRID",
+        "recommended_label_tr": "Biyosolar Hibrit (Yeşil Çatı + GES)",
+        "priority_score": 65.71,
+        "guardrail_triggered": false,
+        "guardrail_note_tr": "Tüm 3B geometri ve statik yük ön-eleme kriterleri sağlandı.",
+        "xai_contributions_pct": {
+          "solar_synergy": 25.5,
+          "thermal_uhi": 33.8,
+          "stormwater": 23.7,
+          "financial_roi": 17.0
+        },
+        "explanation_tr": "+6.1 °C yüzey ısı adası anomalisi ve yüksek soğutma talebi nedeniyle biyosolar katman hücre sıcaklığını 7.0 °C düşürerek PV üretimini +%3.2 (+8.3 MWh/yıl) artırıyor ve yılda 786 m³ yağmur suyu tutuyor.",
+        "usable_veg_area_m2": 1722.0,
+        "usable_pv_area_m2": 1167.4,
+        "installed_kwp": 251.0,
+        "cell_temp_std_c": 55.56,
+        "cell_temp_bio_c": 48.53,
+        "biosolar_temp_drop_c": 7.03,
+        "annual_pv_std_mwh": 259.92,
+        "annual_pv_bio_mwh": 268.25,
+        "biosolar_cooling_gain_mwh": 8.32,
+        "biosolar_cooling_gain_pct": 3.2,
+        "hvac_thermal_savings_mwh_eq": 17.0,
+        "stormwater_retained_m3": 785.9,
+        "selected_capex_tl": 8539091.0,
+        "selected_annual_mwh": 285.25,
+        "selected_extra_bio_mwh": 8.32,
+        "selected_stormwater_m3": 785.9,
+        "selected_co2_tons": 128.61,
+        "selected_payback_years": 7.32,
+        "selected_npv_tl": 169401.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 5898439.57,
+            "annual_net_benefit_tl": 1003208.08,
+            "simple_payback_years": 5.88,
+            "npv_20yr_tl": 1594966.59
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 3185700.0,
+            "annual_net_benefit_tl": 119537.69,
+            "simple_payback_years": 26.65,
+            "npv_20yr_tl": -2292819.97
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 8539091.2,
+            "annual_net_benefit_tl": 1165882.36,
+            "simple_payback_years": 7.32,
+            "npv_20yr_tl": 169401.39
+          }
+        },
+        "in_selected_portfolio": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.023,
+              41.1067
+            ],
+            [
+              29.0241,
+              41.1067
+            ],
+            [
+              29.0241,
+              41.1075
+            ],
+            [
+              29.023,
+              41.1075
+            ],
+            [
+              29.023,
+              41.1067
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-04",
+        "name": "Örnek Merkez Kütüphane (Sentetik)",
+        "building_type": "academic",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 1950.0,
+        "height_m": 15.0,
+        "slope_deg": 4.0,
+        "azimuth_deg": 190.0,
+        "obstacle_ratio": 0.12,
+        "shading_factor_3d": 0.11,
+        "structural_reserve_kg_m2": 170.0,
+        "lst_uhi_anomaly_c": 4.9,
+        "recommended_class": "BIOSOLAR_HYBRID",
+        "recommended_label_tr": "Biyosolar Hibrit (Yeşil Çatı + GES)",
+        "priority_score": 58.55,
+        "guardrail_triggered": false,
+        "guardrail_note_tr": "Tüm 3B geometri ve statik yük ön-eleme kriterleri sağlandı.",
+        "xai_contributions_pct": {
+          "solar_synergy": 23.5,
+          "thermal_uhi": 30.7,
+          "stormwater": 28.4,
+          "financial_roi": 17.3
+        },
+        "explanation_tr": "+4.9 °C yüzey ısı adası anomalisi ve yüksek soğutma talebi nedeniyle biyosolar katman hücre sıcaklığını 6.3 °C düşürerek PV üretimini +%2.8 (+7.0 MWh/yıl) artırıyor ve yılda 783 m³ yağmur suyu tutuyor.",
+        "usable_veg_area_m2": 1716.0,
+        "usable_pv_area_m2": 1141.7,
+        "installed_kwp": 245.5,
+        "cell_temp_std_c": 53.92,
+        "cell_temp_bio_c": 47.64,
+        "biosolar_temp_drop_c": 6.28,
+        "annual_pv_std_mwh": 245.09,
+        "annual_pv_bio_mwh": 252.05,
+        "biosolar_cooling_gain_mwh": 6.96,
+        "biosolar_cooling_gain_pct": 2.84,
+        "hvac_thermal_savings_mwh_eq": 14.01,
+        "stormwater_retained_m3": 783.2,
+        "selected_capex_tl": 8406650.0,
+        "selected_annual_mwh": 266.07,
+        "selected_extra_bio_mwh": 6.96,
+        "selected_stormwater_m3": 783.2,
+        "selected_co2_tons": 120.16,
+        "selected_payback_years": 7.72,
+        "selected_npv_tl": -274347.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 5768644.38,
+            "annual_net_benefit_tl": 942847.58,
+            "simple_payback_years": 6.12,
+            "npv_20yr_tl": 1273902.45
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 3174600.0,
+            "annual_net_benefit_tl": 108598.74,
+            "simple_payback_years": 29.23,
+            "npv_20yr_tl": -2363427.82
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 8406649.72,
+            "annual_net_benefit_tl": 1088742.72,
+            "simple_payback_years": 7.72,
+            "npv_20yr_tl": -274347.34
+          }
+        },
+        "in_selected_portfolio": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0212,
+              41.1052
+            ],
+            [
+              29.0224,
+              41.1052
+            ],
+            [
+              29.0224,
+              41.1059
+            ],
+            [
+              29.0212,
+              41.1059
+            ],
+            [
+              29.0212,
+              41.1052
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-05",
+        "name": "Örnek Şebeke Santral Binası (Sentetik)",
+        "building_type": "data_center",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 1550.0,
+        "height_m": 12.0,
+        "slope_deg": 1.8,
+        "azimuth_deg": 180.0,
+        "obstacle_ratio": 0.15,
+        "shading_factor_3d": 0.05,
+        "structural_reserve_kg_m2": 225.0,
+        "lst_uhi_anomaly_c": 6.5,
+        "recommended_class": "BIOSOLAR_HYBRID",
+        "recommended_label_tr": "Biyosolar Hibrit (Yeşil Çatı + GES)",
+        "priority_score": 70.3,
+        "guardrail_triggered": false,
+        "guardrail_note_tr": "Tüm 3B geometri ve statik yük ön-eleme kriterleri sağlandı.",
+        "xai_contributions_pct": {
+          "solar_synergy": 25.9,
+          "thermal_uhi": 34.6,
+          "stormwater": 22.7,
+          "financial_roi": 16.8
+        },
+        "explanation_tr": "+6.5 °C yüzey ısı adası anomalisi ve yüksek soğutma talebi nedeniyle biyosolar katman hücre sıcaklığını 7.3 °C düşürerek PV üretimini +%3.3 (+6.8 MWh/yıl) artırıyor ve yılda 601 m³ yağmur suyu tutuyor.",
+        "usable_veg_area_m2": 1317.5,
+        "usable_pv_area_m2": 901.5,
+        "installed_kwp": 193.8,
+        "cell_temp_std_c": 56.18,
+        "cell_temp_bio_c": 48.86,
+        "biosolar_temp_drop_c": 7.32,
+        "annual_pv_std_mwh": 204.45,
+        "annual_pv_bio_mwh": 211.29,
+        "biosolar_cooling_gain_mwh": 6.84,
+        "biosolar_cooling_gain_pct": 3.34,
+        "hvac_thermal_savings_mwh_eq": 15.18,
+        "stormwater_retained_m3": 601.3,
+        "selected_capex_tl": 6572669.0,
+        "selected_annual_mwh": 226.47,
+        "selected_extra_bio_mwh": 6.84,
+        "selected_stormwater_m3": 601.3,
+        "selected_co2_tons": 102.02,
+        "selected_payback_years": 7.08,
+        "selected_npv_tl": 364423.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 4554825.59,
+            "annual_net_benefit_tl": 790382.05,
+            "simple_payback_years": 5.76,
+            "npv_20yr_tl": 1348888.56
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 2437375.0,
+            "annual_net_benefit_tl": 103342.54,
+            "simple_payback_years": 23.59,
+            "npv_20yr_tl": -1665463.71
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 6572668.56,
+            "annual_net_benefit_tl": 928729.35,
+            "simple_payback_years": 7.08,
+            "npv_20yr_tl": 364422.95
+          }
+        },
+        "in_selected_portfolio": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0191,
+              41.1053
+            ],
+            [
+              29.0201,
+              41.1053
+            ],
+            [
+              29.0201,
+              41.106
+            ],
+            [
+              29.0191,
+              41.106
+            ],
+            [
+              29.0191,
+              41.1053
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-06",
+        "name": "Örnek Hafif Çelik Lojistik Depo (Sentetik)",
+        "building_type": "warehouse",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 4200.0,
+        "height_m": 11.0,
+        "slope_deg": 12.0,
+        "azimuth_deg": 178.0,
+        "obstacle_ratio": 0.08,
+        "shading_factor_3d": 0.04,
+        "structural_reserve_kg_m2": 55.0,
+        "lst_uhi_anomaly_c": 5.8,
+        "recommended_class": "STANDARD_PV",
+        "recommended_label_tr": "Standart Hafif GES",
+        "priority_score": 42.62,
+        "guardrail_triggered": true,
+        "guardrail_note_tr": "Statik Kilit: Yük rezervi (55 kg/m²) suya doygun biyosolar eşiğinin (110 kg/m²) altında olduğundan hafif Standart GES seçildi.",
+        "xai_contributions_pct": {
+          "solar_synergy": 29.6,
+          "thermal_uhi": 31.3,
+          "stormwater": 8.1,
+          "financial_roi": 31.0
+        },
+        "explanation_tr": "Statik Kilit: Yük rezervi (55 kg/m²) suya doygun biyosolar eşiğinin (110 kg/m²) altında olduğundan hafif Standart GES seçildi. Güçlü güneşlenme (1328 kWh/m²/yıl) ile 620 kWp hafif GES yılda 625.7 MWh temiz elektrik üretir.",
+        "usable_veg_area_m2": 3864.0,
+        "usable_pv_area_m2": 2883.8,
+        "installed_kwp": 620.0,
+        "cell_temp_std_c": 54.05,
+        "cell_temp_bio_c": 47.81,
+        "biosolar_temp_drop_c": 6.24,
+        "annual_pv_std_mwh": 625.7,
+        "annual_pv_bio_mwh": 643.36,
+        "biosolar_cooling_gain_mwh": 17.66,
+        "biosolar_cooling_gain_pct": 2.82,
+        "hvac_thermal_savings_mwh_eq": 9.03,
+        "stormwater_retained_m3": 1763.5,
+        "selected_capex_tl": 14570301.0,
+        "selected_annual_mwh": 625.7,
+        "selected_extra_bio_mwh": 0.0,
+        "selected_stormwater_m3": 0.0,
+        "selected_co2_tons": 275.31,
+        "selected_payback_years": 6.05,
+        "selected_npv_tl": 3426460.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 14570300.88,
+            "annual_net_benefit_tl": 2409384.45,
+            "simple_payback_years": 6.05,
+            "npv_20yr_tl": 3426460.42
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 7148400.0,
+            "annual_net_benefit_tl": 136547.08,
+            "simple_payback_years": 52.35,
+            "npv_20yr_tl": -6128469.32
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 20415578.82,
+            "annual_net_benefit_tl": 2639648.2,
+            "simple_payback_years": 7.73,
+            "npv_20yr_tl": -698875.42
+          }
+        },
+        "in_selected_portfolio": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0248,
+              41.1064
+            ],
+            [
+              29.0265,
+              41.1064
+            ],
+            [
+              29.0265,
+              41.1074
+            ],
+            [
+              29.0248,
+              41.1074
+            ],
+            [
+              29.0248,
+              41.1064
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-07",
+        "name": "Örnek Kapalı Spor Kompleksi (Sentetik)",
+        "building_type": "sports",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 3600.0,
+        "height_m": 19.0,
+        "slope_deg": 15.0,
+        "azimuth_deg": 182.0,
+        "obstacle_ratio": 0.1,
+        "shading_factor_3d": 0.06,
+        "structural_reserve_kg_m2": 68.0,
+        "lst_uhi_anomaly_c": 4.7,
+        "recommended_class": "STANDARD_PV",
+        "recommended_label_tr": "Standart Hafif GES",
+        "priority_score": 42.12,
+        "guardrail_triggered": true,
+        "guardrail_note_tr": "Statik Kilit: Yük rezervi (68 kg/m²) suya doygun biyosolar eşiğinin (110 kg/m²) altında olduğundan hafif Standart GES seçildi.",
+        "xai_contributions_pct": {
+          "solar_synergy": 31.3,
+          "thermal_uhi": 29.2,
+          "stormwater": 7.7,
+          "financial_roi": 31.8
+        },
+        "explanation_tr": "Statik Kilit: Yük rezervi (68 kg/m²) suya doygun biyosolar eşiğinin (110 kg/m²) altında olduğundan hafif Standart GES seçildi. Güçlü güneşlenme (1334 kWh/m²/yıl) ile 515 kWp hafif GES yılda 525.0 MWh temiz elektrik üretir.",
+        "usable_veg_area_m2": 3240.0,
+        "usable_pv_area_m2": 2395.9,
+        "installed_kwp": 515.1,
+        "cell_temp_std_c": 52.95,
+        "cell_temp_bio_c": 47.18,
+        "biosolar_temp_drop_c": 5.77,
+        "annual_pv_std_mwh": 524.97,
+        "annual_pv_bio_mwh": 538.63,
+        "biosolar_cooling_gain_mwh": 13.65,
+        "biosolar_cooling_gain_pct": 2.6,
+        "hvac_thermal_savings_mwh_eq": 15.05,
+        "stormwater_retained_m3": 1478.7,
+        "selected_capex_tl": 12105362.0,
+        "selected_annual_mwh": 524.97,
+        "selected_extra_bio_mwh": 0.0,
+        "selected_stormwater_m3": 0.0,
+        "selected_co2_tons": 230.99,
+        "selected_payback_years": 5.98,
+        "selected_npv_tl": 3007648.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 12105361.55,
+            "annual_net_benefit_tl": 2023311.22,
+            "simple_payback_years": 5.98,
+            "npv_20yr_tl": 3007647.54
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 5994000.0,
+            "annual_net_benefit_tl": 148710.14,
+            "simple_payback_years": 40.31,
+            "npv_20yr_tl": -4883218.03
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 17013399.86,
+            "annual_net_benefit_tl": 2245644.91,
+            "simple_payback_years": 7.58,
+            "npv_20yr_tl": -239681.77
+          }
+        },
+        "in_selected_portfolio": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0247,
+              41.1048
+            ],
+            [
+              29.0263,
+              41.1048
+            ],
+            [
+              29.0263,
+              41.1057
+            ],
+            [
+              29.0247,
+              41.1057
+            ],
+            [
+              29.0247,
+              41.1048
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-08",
+        "name": "Örnek Güney Otopark Gölgeliği & Atölye (Sentetik)",
+        "building_type": "utility",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 1800.0,
+        "height_m": 9.0,
+        "slope_deg": 18.0,
+        "azimuth_deg": 170.0,
+        "obstacle_ratio": 0.09,
+        "shading_factor_3d": 0.08,
+        "structural_reserve_kg_m2": 48.0,
+        "lst_uhi_anomaly_c": 5.1,
+        "recommended_class": "STANDARD_PV",
+        "recommended_label_tr": "Standart Hafif GES",
+        "priority_score": 39.97,
+        "guardrail_triggered": true,
+        "guardrail_note_tr": "Statik Kilit: Yük rezervi (48 kg/m²) suya doygun biyosolar eşiğinin (110 kg/m²) altında olduğundan hafif Standart GES seçildi.",
+        "xai_contributions_pct": {
+          "solar_synergy": 32.0,
+          "thermal_uhi": 29.3,
+          "stormwater": 5.6,
+          "financial_roi": 33.2
+        },
+        "explanation_tr": "Statik Kilit: Yük rezervi (48 kg/m²) suya doygun biyosolar eşiğinin (110 kg/m²) altında olduğundan hafif Standart GES seçildi. Güçlü güneşlenme (1329 kWh/m²/yıl) ile 258 kWp hafif GES yılda 261.1 MWh temiz elektrik üretir.",
+        "usable_veg_area_m2": 1638.0,
+        "usable_pv_area_m2": 1200.1,
+        "installed_kwp": 258.0,
+        "cell_temp_std_c": 53.68,
+        "cell_temp_bio_c": 47.56,
+        "biosolar_temp_drop_c": 6.12,
+        "annual_pv_std_mwh": 261.1,
+        "annual_pv_bio_mwh": 268.32,
+        "biosolar_cooling_gain_mwh": 7.22,
+        "biosolar_cooling_gain_pct": 2.77,
+        "hvac_thermal_savings_mwh_eq": 4.17,
+        "stormwater_retained_m3": 747.6,
+        "selected_capex_tl": 6063325.0,
+        "selected_annual_mwh": 261.1,
+        "selected_extra_bio_mwh": 0.0,
+        "selected_stormwater_m3": 0.0,
+        "selected_co2_tons": 114.88,
+        "selected_payback_years": 6.03,
+        "selected_npv_tl": 1448445.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 6063324.98,
+            "annual_net_benefit_tl": 1005666.66,
+            "simple_payback_years": 6.03,
+            "npv_20yr_tl": 1448445.41
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 3030300.0,
+            "annual_net_benefit_tl": 57912.87,
+            "simple_payback_years": 52.33,
+            "npv_20yr_tl": -2597723.11
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 8548007.48,
+            "annual_net_benefit_tl": 1102105.06,
+            "simple_payback_years": 7.76,
+            "npv_20yr_tl": -315895.86
+          }
+        },
+        "in_selected_portfolio": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0229,
+              41.1038
+            ],
+            [
+              29.0242,
+              41.1038
+            ],
+            [
+              29.0242,
+              41.1045
+            ],
+            [
+              29.0229,
+              41.1045
+            ],
+            [
+              29.0229,
+              41.1038
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-09",
+        "name": "Örnek Kule Arkası Gölgeli Sosyal Merkez (Sentetik)",
+        "building_type": "office",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 1650.0,
+        "height_m": 10.0,
+        "slope_deg": 3.0,
+        "azimuth_deg": 200.0,
+        "obstacle_ratio": 0.15,
+        "shading_factor_3d": 0.39,
+        "structural_reserve_kg_m2": 165.0,
+        "lst_uhi_anomaly_c": 5.9,
+        "recommended_class": "EXTENSIVE_GREEN_ROOF",
+        "recommended_label_tr": "Ekstansif Yeşil Çatı (Su & İklim)",
+        "priority_score": 32.2,
+        "guardrail_triggered": true,
+        "guardrail_note_tr": "3B Gölge Filtresi: Gölge oranı (%39) GES verimini düşürdüğü için yağmur suyu ve yalıtım odaklı Ekstansif Yeşil Çatı seçildi.",
+        "xai_contributions_pct": {
+          "solar_synergy": 0.0,
+          "thermal_uhi": 54.4,
+          "stormwater": 45.6,
+          "financial_roi": 0.0
+        },
+        "explanation_tr": "3B Gölge Filtresi: Gölge oranı (%39) GES verimini düşürdüğü için yağmur suyu ve yalıtım odaklı Ekstansif Yeşil Çatı seçildi. Buna karşılık 165 kg/m² statik rezerv ile yılda 640 m³ taşkın suyu tutumu ve 10.8 MWh eşdeğeri bina yalıtım kazancı sağlanır.",
+        "usable_veg_area_m2": 1402.5,
+        "usable_pv_area_m2": 809.5,
+        "installed_kwp": 174.0,
+        "cell_temp_std_c": 55.25,
+        "cell_temp_bio_c": 48.37,
+        "biosolar_temp_drop_c": 6.88,
+        "annual_pv_std_mwh": 118.38,
+        "annual_pv_bio_mwh": 122.09,
+        "biosolar_cooling_gain_mwh": 3.71,
+        "biosolar_cooling_gain_pct": 3.13,
+        "hvac_thermal_savings_mwh_eq": 10.84,
+        "stormwater_retained_m3": 640.1,
+        "selected_capex_tl": 2594625.0,
+        "selected_annual_mwh": 10.84,
+        "selected_extra_bio_mwh": 0.0,
+        "selected_stormwater_m3": 640.1,
+        "selected_co2_tons": 7.29,
+        "selected_payback_years": 29.36,
+        "selected_npv_tl": -1934486.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 4089760.65,
+            "annual_net_benefit_tl": 435838.51,
+            "simple_payback_years": 9.38,
+            "npv_20yr_tl": -834289.5
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 2594625.0,
+            "annual_net_benefit_tl": 88378.59,
+            "simple_payback_years": 29.36,
+            "npv_20yr_tl": -1934486.1
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 6283322.51,
+            "annual_net_benefit_tl": 545805.85,
+            "simple_payback_years": 11.51,
+            "npv_20yr_tl": -2206456.49
+          }
+        },
+        "in_selected_portfolio": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.023,
+              41.1053
+            ],
+            [
+              29.024,
+              41.1053
+            ],
+            [
+              29.024,
+              41.106
+            ],
+            [
+              29.023,
+              41.106
+            ],
+            [
+              29.023,
+              41.1053
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-10",
+        "name": "Örnek Çukur Havza Konferans Salonu (Sentetik)",
+        "building_type": "academic",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 1400.0,
+        "height_m": 11.0,
+        "slope_deg": 4.5,
+        "azimuth_deg": 265.0,
+        "obstacle_ratio": 0.17,
+        "shading_factor_3d": 0.36,
+        "structural_reserve_kg_m2": 155.0,
+        "lst_uhi_anomaly_c": 5.5,
+        "recommended_class": "EXTENSIVE_GREEN_ROOF",
+        "recommended_label_tr": "Ekstansif Yeşil Çatı (Su & İklim)",
+        "priority_score": 30.05,
+        "guardrail_triggered": true,
+        "guardrail_note_tr": "3B Gölge Filtresi: Gölge oranı (%36) GES verimini düşürdüğü için yağmur suyu ve yalıtım odaklı Ekstansif Yeşil Çatı seçildi.",
+        "xai_contributions_pct": {
+          "solar_synergy": 0.0,
+          "thermal_uhi": 53.8,
+          "stormwater": 46.2,
+          "financial_roi": 0.0
+        },
+        "explanation_tr": "3B Gölge Filtresi: Gölge oranı (%36) GES verimini düşürdüğü için yağmur suyu ve yalıtım odaklı Ekstansif Yeşil Çatı seçildi. Buna karşılık 155 kg/m² statik rezerv ile yılda 530 m³ taşkın suyu tutumu ve 8.4 MWh eşdeğeri bina yalıtım kazancı sağlanır.",
+        "usable_veg_area_m2": 1162.0,
+        "usable_pv_area_m2": 681.6,
+        "installed_kwp": 146.6,
+        "cell_temp_std_c": 54.63,
+        "cell_temp_bio_c": 48.04,
+        "biosolar_temp_drop_c": 6.59,
+        "annual_pv_std_mwh": 104.88,
+        "annual_pv_bio_mwh": 108.02,
+        "biosolar_cooling_gain_mwh": 3.14,
+        "biosolar_cooling_gain_pct": 2.99,
+        "hvac_thermal_savings_mwh_eq": 8.37,
+        "stormwater_retained_m3": 530.3,
+        "selected_capex_tl": 2149700.0,
+        "selected_annual_mwh": 8.37,
+        "selected_extra_bio_mwh": 0.0,
+        "selected_stormwater_m3": 530.3,
+        "selected_co2_tons": 5.77,
+        "selected_payback_years": 30.61,
+        "selected_npv_tl": -1625080.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 3443931.53,
+            "annual_net_benefit_tl": 388843.44,
+            "simple_payback_years": 8.86,
+            "npv_20yr_tl": -539487.41
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 2149700.0,
+            "annual_net_benefit_tl": 70235.51,
+            "simple_payback_years": 30.61,
+            "npv_20yr_tl": -1625079.79
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 5258013.64,
+            "annual_net_benefit_tl": 477294.11,
+            "simple_payback_years": 11.02,
+            "npv_20yr_tl": -1692892.2
+          }
+        },
+        "in_selected_portfolio": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0209,
+              41.1039
+            ],
+            [
+              29.022,
+              41.1039
+            ],
+            [
+              29.022,
+              41.1046
+            ],
+            [
+              29.0209,
+              41.1046
+            ],
+            [
+              29.0209,
+              41.1039
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-11",
+        "name": "Örnek Yurt ve Yaşam Bloğu C (Sentetik)",
+        "building_type": "office",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 2300.0,
+        "height_m": 21.0,
+        "slope_deg": 2.8,
+        "azimuth_deg": 172.0,
+        "obstacle_ratio": 0.19,
+        "shading_factor_3d": 0.1,
+        "structural_reserve_kg_m2": 160.0,
+        "lst_uhi_anomaly_c": 5.2,
+        "recommended_class": "BIOSOLAR_HYBRID",
+        "recommended_label_tr": "Biyosolar Hibrit (Yeşil Çatı + GES)",
+        "priority_score": 59.48,
+        "guardrail_triggered": false,
+        "guardrail_note_tr": "Tüm 3B geometri ve statik yük ön-eleme kriterleri sağlandı.",
+        "xai_contributions_pct": {
+          "solar_synergy": 24.4,
+          "thermal_uhi": 31.3,
+          "stormwater": 27.0,
+          "financial_roi": 17.3
+        },
+        "explanation_tr": "+5.2 °C yüzey ısı adası anomalisi ve yüksek soğutma talebi nedeniyle biyosolar katman hücre sıcaklığını 6.6 °C düşürerek PV üretimini +%3.0 (+8.1 MWh/yıl) artırıyor ve yılda 850 m³ yağmur suyu tutuyor.",
+        "usable_veg_area_m2": 1863.0,
+        "usable_pv_area_m2": 1245.4,
+        "installed_kwp": 267.8,
+        "cell_temp_std_c": 54.55,
+        "cell_temp_bio_c": 47.96,
+        "biosolar_temp_drop_c": 6.59,
+        "annual_pv_std_mwh": 269.58,
+        "annual_pv_bio_mwh": 277.64,
+        "biosolar_cooling_gain_mwh": 8.06,
+        "biosolar_cooling_gain_pct": 2.99,
+        "hvac_thermal_savings_mwh_eq": 14.93,
+        "stormwater_retained_m3": 850.3,
+        "selected_capex_tl": 9154671.0,
+        "selected_annual_mwh": 292.57,
+        "selected_extra_bio_mwh": 8.06,
+        "selected_stormwater_m3": 850.3,
+        "selected_co2_tons": 132.08,
+        "selected_payback_years": 7.66,
+        "selected_npv_tl": -229263.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 6292461.81,
+            "annual_net_benefit_tl": 1037842.75,
+            "simple_payback_years": 6.06,
+            "npv_20yr_tl": 1459646.12
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 3446550.0,
+            "annual_net_benefit_tl": 114473.8,
+            "simple_payback_years": 30.11,
+            "npv_20yr_tl": -2591494.42
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 9154671.1,
+            "annual_net_benefit_tl": 1194922.72,
+            "simple_payback_years": 7.66,
+            "npv_20yr_tl": -229263.22
+          }
+        },
+        "in_selected_portfolio": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.019,
+              41.1038
+            ],
+            [
+              29.0203,
+              41.1038
+            ],
+            [
+              29.0203,
+              41.1046
+            ],
+            [
+              29.019,
+              41.1046
+            ],
+            [
+              29.019,
+              41.1038
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-12",
+        "name": "Örnek Dik Kırma Çatılı Tarihi İdari Bina (Sentetik)",
+        "building_type": "heritage",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 1150.0,
+        "height_m": 14.0,
+        "slope_deg": 39.5,
+        "azimuth_deg": 335.0,
+        "obstacle_ratio": 0.28,
+        "shading_factor_3d": 0.31,
+        "structural_reserve_kg_m2": 22.0,
+        "lst_uhi_anomaly_c": 3.4,
+        "recommended_class": "NOT_SUITABLE",
+        "recommended_label_tr": "Mühendislik Kısıtı — Uygun Değil",
+        "priority_score": 1.54,
+        "guardrail_triggered": true,
+        "guardrail_note_tr": "Statik Güvenlik Kilidi: Ek yük rezervi (22 kg/m²) asgari hafif GES eşiğinin (25 kg/m²) altında.",
+        "xai_contributions_pct": {
+          "solar_synergy": 0.0,
+          "thermal_uhi": 83.2,
+          "stormwater": 16.8,
+          "financial_roi": 0.0
+        },
+        "explanation_tr": "Statik Güvenlik Kilidi: Ek yük rezervi (22 kg/m²) asgari hafif GES eşiğinin (25 kg/m²) altında. Yatırım bütçesi diğer yüksek verimli çatılara yönlendirilmelidir.",
+        "usable_veg_area_m2": 828.0,
+        "usable_pv_area_m2": 541.5,
+        "installed_kwp": 116.4,
+        "cell_temp_std_c": 51.76,
+        "cell_temp_bio_c": 46.47,
+        "biosolar_temp_drop_c": 5.29,
+        "annual_pv_std_mwh": 61.52,
+        "annual_pv_bio_mwh": 62.97,
+        "biosolar_cooling_gain_mwh": 1.46,
+        "biosolar_cooling_gain_pct": 2.37,
+        "hvac_thermal_savings_mwh_eq": 3.26,
+        "stormwater_retained_m3": 377.9,
+        "selected_capex_tl": 0.0,
+        "selected_annual_mwh": 0.0,
+        "selected_extra_bio_mwh": 0.0,
+        "selected_stormwater_m3": 0.0,
+        "selected_co2_tons": 0.0,
+        "selected_payback_years": 0.0,
+        "selected_npv_tl": 0.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 2735905.71,
+            "annual_net_benefit_tl": 217330.27,
+            "simple_payback_years": 12.59,
+            "npv_20yr_tl": -1112569.55
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 1531800.0,
+            "annual_net_benefit_tl": 33380.41,
+            "simple_payback_years": 45.89,
+            "npv_20yr_tl": -1282466.94
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 4011643.37,
+            "annual_net_benefit_tl": 260672.3,
+            "simple_payback_years": 15.39,
+            "npv_20yr_tl": -2064566.32
+          }
+        },
+        "in_selected_portfolio": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0176,
+              41.1054
+            ],
+            [
+              29.0185,
+              41.1054
+            ],
+            [
+              29.0185,
+              41.1061
+            ],
+            [
+              29.0176,
+              41.1061
+            ],
+            [
+              29.0176,
+              41.1054
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-13",
+        "name": "Örnek Yoğun Tesisatlı ve Ağaç Gölgeli Ek Bina (Sentetik)",
+        "building_type": "utility",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 850.0,
+        "height_m": 8.0,
+        "slope_deg": 6.0,
+        "azimuth_deg": 310.0,
+        "obstacle_ratio": 0.44,
+        "shading_factor_3d": 0.53,
+        "structural_reserve_kg_m2": 95.0,
+        "lst_uhi_anomaly_c": 2.3,
+        "recommended_class": "NOT_SUITABLE",
+        "recommended_label_tr": "Mühendislik Kısıtı — Uygun Değil",
+        "priority_score": 0.9,
+        "guardrail_triggered": true,
+        "guardrail_note_tr": "3B Gölgeleme Kilidi: Yıllık gölge kaybı (%53) ekonomik ve biyolojik eşiği aşıyor.",
+        "xai_contributions_pct": {
+          "solar_synergy": 0.0,
+          "thermal_uhi": 76.3,
+          "stormwater": 23.7,
+          "financial_roi": 0.0
+        },
+        "explanation_tr": "3B Gölgeleme Kilidi: Yıllık gölge kaybı (%53) ekonomik ve biyolojik eşiği aşıyor. Yatırım bütçesi diğer yüksek verimli çatılara yönlendirilmelidir.",
+        "usable_veg_area_m2": 476.0,
+        "usable_pv_area_m2": 253.7,
+        "installed_kwp": 54.6,
+        "cell_temp_std_c": 50.99,
+        "cell_temp_bio_c": 45.98,
+        "biosolar_temp_drop_c": 5.01,
+        "annual_pv_std_mwh": 29.14,
+        "annual_pv_bio_mwh": 29.8,
+        "biosolar_cooling_gain_mwh": 0.65,
+        "biosolar_cooling_gain_pct": 2.24,
+        "hvac_thermal_savings_mwh_eq": 1.22,
+        "stormwater_retained_m3": 217.2,
+        "selected_capex_tl": 0.0,
+        "selected_annual_mwh": 0.0,
+        "selected_extra_bio_mwh": 0.0,
+        "selected_stormwater_m3": 0.0,
+        "selected_co2_tons": 0.0,
+        "selected_payback_years": 0.0,
+        "selected_npv_tl": 0.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 1281979.92,
+            "annual_net_benefit_tl": 103177.74,
+            "simple_payback_years": 12.42,
+            "npv_20yr_tl": -511299.59
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 880600.0,
+            "annual_net_benefit_tl": 16045.63,
+            "simple_payback_years": 54.88,
+            "npv_20yr_tl": -760748.1
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 2032825.12,
+            "annual_net_benefit_tl": 123906.25,
+            "simple_payback_years": 16.41,
+            "npv_20yr_tl": -1107314.38
+          }
+        },
+        "in_selected_portfolio": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0176,
+              41.1068
+            ],
+            [
+              29.0184,
+              41.1068
+            ],
+            [
+              29.0184,
+              41.1073
+            ],
+            [
+              29.0176,
+              41.1073
+            ],
+            [
+              29.0176,
+              41.1068
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-14",
+        "name": "Örnek İnovasyon Kuluçka Merkezi (Sentetik)",
+        "building_type": "r_and_d",
+        "is_synthetic": true,
+        "gross_roof_area_m2": 1750.0,
+        "height_m": 17.0,
+        "slope_deg": 2.2,
+        "azimuth_deg": 184.0,
+        "obstacle_ratio": 0.13,
+        "shading_factor_3d": 0.08,
+        "structural_reserve_kg_m2": 190.0,
+        "lst_uhi_anomaly_c": 5.7,
+        "recommended_class": "BIOSOLAR_HYBRID",
+        "recommended_label_tr": "Biyosolar Hibrit (Yeşil Çatı + GES)",
+        "priority_score": 63.24,
+        "guardrail_triggered": false,
+        "guardrail_note_tr": "Tüm 3B geometri ve statik yük ön-eleme kriterleri sağlandı.",
+        "xai_contributions_pct": {
+          "solar_synergy": 25.4,
+          "thermal_uhi": 32.5,
+          "stormwater": 25.0,
+          "financial_roi": 17.2
+        },
+        "explanation_tr": "+5.7 °C yüzey ısı adası anomalisi ve yüksek soğutma talebi nedeniyle biyosolar katman hücre sıcaklığını 6.9 °C düşürerek PV üretimini +%3.1 (+7.1 MWh/yıl) artırıyor ve yılda 695 m³ yağmur suyu tutuyor.",
+        "usable_veg_area_m2": 1522.5,
+        "usable_pv_area_m2": 1027.4,
+        "installed_kwp": 220.9,
+        "cell_temp_std_c": 55.16,
+        "cell_temp_bio_c": 48.3,
+        "biosolar_temp_drop_c": 6.86,
+        "annual_pv_std_mwh": 226.7,
+        "annual_pv_bio_mwh": 233.77,
+        "biosolar_cooling_gain_mwh": 7.07,
+        "biosolar_cooling_gain_pct": 3.12,
+        "hvac_thermal_savings_mwh_eq": 13.63,
+        "stormwater_retained_m3": 694.9,
+        "selected_capex_tl": 7527029.0,
+        "selected_annual_mwh": 247.4,
+        "selected_extra_bio_mwh": 7.07,
+        "selected_stormwater_m3": 694.9,
+        "selected_co2_tons": 111.6,
+        "selected_payback_years": 7.44,
+        "selected_npv_tl": 34397.0,
+        "financials": {
+          "STANDARD_PV": {
+            "option_code": "STANDARD_PV",
+            "capex_tl": 5190852.61,
+            "annual_net_benefit_tl": 874263.54,
+            "simple_payback_years": 5.94,
+            "npv_20yr_tl": 1339409.6
+          },
+          "EXTENSIVE_GREEN_ROOF": {
+            "option_code": "EXTENSIVE_GREEN_ROOF",
+            "capex_tl": 2816625.0,
+            "annual_net_benefit_tl": 101135.71,
+            "simple_payback_years": 27.85,
+            "npv_20yr_tl": -2061197.49
+          },
+          "BIOSOLAR_HYBRID": {
+            "option_code": "BIOSOLAR_HYBRID",
+            "capex_tl": 7527028.95,
+            "annual_net_benefit_tl": 1012314.45,
+            "simple_payback_years": 7.44,
+            "npv_20yr_tl": 34396.79
+          }
+        },
+        "in_selected_portfolio": false
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0248,
+              41.1037
+            ],
+            [
+              29.026,
+              41.1037
+            ],
+            [
+              29.026,
+              41.1044
+            ],
+            [
+              29.0248,
+              41.1044
+            ],
+            [
+              29.0248,
+              41.1037
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

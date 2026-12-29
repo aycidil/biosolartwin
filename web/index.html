@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BioSolarTwin — 3B Biyosolar Çatı Dijital İkiz ve Karar Destek Platformu</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="synthetic-banner">
+    <span class="badge-pill">ÇEVRİMDIŞI DEMO</span>
+    <strong>ÖRNEK / SENTETİK VERİ SETİ:</strong>
+    Bu prototip gerçek kurum veya kişi verisi içermez; tüm bina geometrileri ve finansal çıktılar sentetik simülasyon verisidir.
+    <span id="mode-indicator" class="mode-tag">Mod: Yerel</span>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-logo">BST</div>
+      <div>
+        <h1>BioSolarTwin <span>3B Biyosolar Çatı Dijital İkizi</span></h1>
+        <p>İTÜ Geomatik Mühendisliği Ekibi • 3B Nokta Bulutu + Termal Uydu + Açıklanabilir AI Karar Motoru</p>
+      </div>
+    </div>
+    <div class="controls-bar">
+      <div class="control-group">
+        <label for="budget-slider">Yatırım Bütçesi (CAPEX): <strong id="budget-display">25,0 Milyon TL</strong></label>
+        <input type="range" id="budget-slider" min="5" max="65" step="1" value="25" />
+      </div>
+      <div class="control-group">
+        <label for="climate-select">İklim / Isı Adası Senaryosu</label>
+        <select id="climate-select">
+          <option value="0">Referans Yaz Profili (+0,0 °C)</option>
+          <option value="2">Aşırı Sıcak Hava Dalgası (+2,0 °C)</option>
+          <option value="3.5">2040 Kentsel Isı Stresi (+3,5 °C)</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="layer-select">Harita Katmanı</label>
+        <select id="layer-select">
+          <option value="decision">Önerilen Karar Sınıfı</option>
+          <option value="thermal">Uydu Termal Anomalisi (LST)</option>
+          <option value="structural">Statik Rezerv &amp; 3B Gölge</option>
+        </select>
+      </div>
+      <button id="export-csv-btn" class="btn-export" type="button">CSV İndir</button>
+    </div>
+  </header>
+
+  <section class="kpi-strip" aria-label="Portföy Özet Göstergeleri">
+    <div class="kpi-card">
+      <span class="kpi-label">Seçilen Portföy Yatırımı</span>
+      <strong class="kpi-value" id="kpi-capex">-</strong>
+      <small id="kpi-count">-</small>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Toplam Temiz Enerji + Yalıtım</span>
+      <strong class="kpi-value accent-amber" id="kpi-energy">-</strong>
+      <small>Yıllık şebeke tasarruf eşdeğeri</small>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Biyosolar Soğutma Ek Kazancı</span>
+      <strong class="kpi-value accent-emerald" id="kpi-biogain">-</strong>
+      <small>Evapotranspirasyon panel soğutma farkı</small>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Tutulan Yağmur Suyu (Taşkın Önleme)</span>
+      <strong class="kpi-value accent-cyan" id="kpi-storm">-</strong>
+      <small>Şebekeye binmeyen yıllık akış hacmi</small>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Karbon Azaltımı &amp; Amortisman</span>
+      <strong class="kpi-value accent-lime" id="kpi-co2">-</strong>
+      <small id="kpi-payback">-</small>
+    </div>
+  </section>
+
+  <main class="workspace-grid">
+    <section class="map-panel">
+      <div class="panel-header">
+        <div>
+          <h2>2.5B Kampüs Çatı Dijital İkiz Haritası <span class="sub-tag">(Sentetik 14 Bina)</span></h2>
+          <p>Detaylı fiziksel simülasyon ve XAI karar açıklaması için herhangi bir binaya tıklayın. Parlak çerçeveli çatılar mevcut bütçe portföyündedir.</p>
+        </div>
+        <div class="legend" id="map-legend">
+          <span><i class="dot dot-bio"></i>Biyosolar Hibrit</span>
+          <span><i class="dot dot-pv"></i>Standart GES</span>
+          <span><i class="dot dot-green"></i>Ekstansif Yeşil Çatı</span>
+          <span><i class="dot dot-none"></i>Uygun Değil</span>
+        </div>
+      </div>
+
+      <div class="svg-stage-wrap">
+        <svg id="campus-svg" viewBox="0 0 880 470" role="img" aria-label="2.5B Biyosolar Çatı Haritası"></svg>
+      </div>
+    </section>
+
+    <aside class="inspector-panel">
+      <div class="inspector-header">
+        <div>
+          <span class="building-code" id="insp-id">SYN-BLD-01</span>
+          <h2 id="insp-name">Bina Seçiniz</h2>
+        </div>
+        <span class="score-badge" id="insp-score">0.0</span>
+      </div>
+
+      <div class="decision-pill" id="insp-class-pill">-</div>
+      <div class="guardrail-box" id="insp-guardrail">-</div>
+
+      <div class="telemetry-grid">
+        <div class="tel-item"><span>Brüt / PV Alanı</span><strong id="tel-area">-</strong></div>
+        <div class="tel-item"><span>3B Eğim / Bakı</span><strong id="tel-slope">-</strong></div>
+        <div class="tel-item"><span>3B Gölge / Engel</span><strong id="tel-shade">-</strong></div>
+        <div class="tel-item"><span>Statik Yük Rezervi</span><strong id="tel-struct">-</strong></div>
+        <div class="tel-item"><span>LST Isı Anomalisi</span><strong id="tel-lst">-</strong></div>
+        <div class="tel-item"><span>Kurulu Güç / Amorti</span><strong id="tel-kwp">-</strong></div>
+      </div>
+
+      <div class="comparison-card">
+        <h3>Standart GES vs. Biyosolar Çatı Fiziksel Karşılaştırması</h3>
+        <div class="comp-row">
+          <div class="comp-meta">
+            <span>Yaz Pik PV Hücre Sıcaklığı</span>
+            <strong id="comp-temp-text">-</strong>
+          </div>
+          <div class="dual-bars">
+            <div class="bar-line">
+              <small>Standart</small>
+              <div class="bar-track"><div id="bar-temp-std" class="bar-fill fill-warn"></div></div>
+              <span id="val-temp-std">-</span>
+            </div>
+            <div class="bar-line">
+              <small>Biyosolar</small>
+              <div class="bar-track"><div id="bar-temp-bio" class="bar-fill fill-bio"></div></div>
+              <span id="val-temp-bio">-</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="comp-row">
+          <div class="comp-meta">
+            <span>Yıllık PV Elektrik Üretimi (MWh/yıl)</span>
+            <strong id="comp-mwh-text" class="accent-emerald">-</strong>
+          </div>
+          <div class="dual-bars">
+            <div class="bar-line">
+              <small>Standart</small>
+              <div class="bar-track"><div id="bar-mwh-std" class="bar-fill fill-pv"></div></div>
+              <span id="val-mwh-std">-</span>
+            </div>
+            <div class="bar-line">
+              <small>Biyosolar</small>
+              <div class="bar-track"><div id="bar-mwh-bio" class="bar-fill fill-bio"></div></div>
+              <span id="val-mwh-bio">-</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="xai-card">
+        <h3>Açıklanabilir Yapay Zekâ (XAI) Karar Katkısı</h3>
+        <p id="insp-explanation" class="xai-text">-</p>
+        <div class="xai-bars" id="xai-bars"></div>
+      </div>
+    </aside>
+  </main>
+
+  <section class="table-section">
+    <div class="panel-header">
+      <h2>Bina Önceliklendirme ve Bütçe Portföy Tablosu <span class="sub-tag">(Örnek/Sentetik Çıktı)</span></h2>
+    </div>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Sıra</th>
+            <th>Kod</th>
+            <th>Bina Adı</th>
+            <th>Önerilen Sistem</th>
+            <th>Öncelik Skoru</th>
+            <th>Portföyde</th>
+            <th>Yatırım (CAPEX)</th>
+            <th>Enerji + Yalıtım</th>
+            <th>Biyosolar Farkı</th>
+            <th>Yağmur Suyu</th>
+            <th>CO₂ Azaltımı</th>
+            <th>Geri Dönüş</th>
+          </tr>
+        </thead>
+        <tbody id="ranking-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,362 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic_campus_roofs",
+  "metadata": {
+    "is_synthetic": true,
+    "dataset_notice": "ÖRNEK / SENTETİK DEMO VERİSİ — Gerçek kişi veya kurum gizli verisi içermez. Yerel/offline prototip doğrulaması için üretilmiştir.",
+    "crs": "EPSG:4326",
+    "climate_profile": "Istanbul_Reference_Synthetic (GHI=1490 kWh/m2/yr, Precipitation=815 mm/yr)"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-01",
+        "name": "Örnek Veri Merkezi A (Sentetik)",
+        "building_type": "data_center",
+        "gross_roof_area_m2": 3200,
+        "height_m": 16,
+        "slope_deg": 2.0,
+        "azimuth_deg": 180,
+        "obstacle_ratio": 0.16,
+        "shading_factor_3d": 0.06,
+        "structural_reserve_kg_m2": 240,
+        "lst_uhi_anomaly_c": 6.8,
+        "albedo": 0.13,
+        "ndvi_surroundings": 0.11,
+        "cooling_demand_intensity": 1.75,
+        "stormwater_zone_weight": 0.88,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0192, 41.1068], [29.0204, 41.1068], [29.0204, 41.1075], [29.0192, 41.1075], [29.0192, 41.1068]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-02",
+        "name": "Örnek Mühendislik Fakültesi B (Sentetik)",
+        "building_type": "academic",
+        "gross_roof_area_m2": 2650,
+        "height_m": 18,
+        "slope_deg": 3.5,
+        "azimuth_deg": 175,
+        "obstacle_ratio": 0.14,
+        "shading_factor_3d": 0.09,
+        "structural_reserve_kg_m2": 185,
+        "lst_uhi_anomaly_c": 5.4,
+        "albedo": 0.16,
+        "ndvi_surroundings": 0.19,
+        "cooling_demand_intensity": 1.20,
+        "stormwater_zone_weight": 0.82,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0210, 41.1066], [29.0223, 41.1066], [29.0223, 41.1073], [29.0210, 41.1073], [29.0210, 41.1066]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-03",
+        "name": "Örnek Teknokent Ar-Ge Plaza (Sentetik)",
+        "building_type": "r_and_d",
+        "gross_roof_area_m2": 2100,
+        "height_m": 24,
+        "slope_deg": 2.5,
+        "azimuth_deg": 185,
+        "obstacle_ratio": 0.18,
+        "shading_factor_3d": 0.07,
+        "structural_reserve_kg_m2": 200,
+        "lst_uhi_anomaly_c": 6.1,
+        "albedo": 0.14,
+        "ndvi_surroundings": 0.14,
+        "cooling_demand_intensity": 1.45,
+        "stormwater_zone_weight": 0.79,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0230, 41.1067], [29.0241, 41.1067], [29.0241, 41.1075], [29.0230, 41.1075], [29.0230, 41.1067]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-04",
+        "name": "Örnek Merkez Kütüphane (Sentetik)",
+        "building_type": "academic",
+        "gross_roof_area_m2": 1950,
+        "height_m": 15,
+        "slope_deg": 4.0,
+        "azimuth_deg": 190,
+        "obstacle_ratio": 0.12,
+        "shading_factor_3d": 0.11,
+        "structural_reserve_kg_m2": 170,
+        "lst_uhi_anomaly_c": 4.9,
+        "albedo": 0.18,
+        "ndvi_surroundings": 0.24,
+        "cooling_demand_intensity": 1.30,
+        "stormwater_zone_weight": 0.85,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0212, 41.1052], [29.0224, 41.1052], [29.0224, 41.1059], [29.0212, 41.1059], [29.0212, 41.1052]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-05",
+        "name": "Örnek Şebeke Santral Binası (Sentetik)",
+        "building_type": "data_center",
+        "gross_roof_area_m2": 1550,
+        "height_m": 12,
+        "slope_deg": 1.8,
+        "azimuth_deg": 180,
+        "obstacle_ratio": 0.15,
+        "shading_factor_3d": 0.05,
+        "structural_reserve_kg_m2": 225,
+        "lst_uhi_anomaly_c": 6.5,
+        "albedo": 0.12,
+        "ndvi_surroundings": 0.10,
+        "cooling_demand_intensity": 1.65,
+        "stormwater_zone_weight": 0.91,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0191, 41.1053], [29.0201, 41.1053], [29.0201, 41.1060], [29.0191, 41.1060], [29.0191, 41.1053]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-06",
+        "name": "Örnek Hafif Çelik Lojistik Depo (Sentetik)",
+        "building_type": "warehouse",
+        "gross_roof_area_m2": 4200,
+        "height_m": 11,
+        "slope_deg": 12.0,
+        "azimuth_deg": 178,
+        "obstacle_ratio": 0.08,
+        "shading_factor_3d": 0.04,
+        "structural_reserve_kg_m2": 55,
+        "lst_uhi_anomaly_c": 5.8,
+        "albedo": 0.26,
+        "ndvi_surroundings": 0.15,
+        "cooling_demand_intensity": 0.35,
+        "stormwater_zone_weight": 0.65,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0248, 41.1064], [29.0265, 41.1064], [29.0265, 41.1074], [29.0248, 41.1074], [29.0248, 41.1064]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-07",
+        "name": "Örnek Kapalı Spor Kompleksi (Sentetik)",
+        "building_type": "sports",
+        "gross_roof_area_m2": 3600,
+        "height_m": 19,
+        "slope_deg": 15.0,
+        "azimuth_deg": 182,
+        "obstacle_ratio": 0.10,
+        "shading_factor_3d": 0.06,
+        "structural_reserve_kg_m2": 68,
+        "lst_uhi_anomaly_c": 4.7,
+        "albedo": 0.29,
+        "ndvi_surroundings": 0.28,
+        "cooling_demand_intensity": 0.75,
+        "stormwater_zone_weight": 0.70,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0247, 41.1048], [29.0263, 41.1048], [29.0263, 41.1057], [29.0247, 41.1057], [29.0247, 41.1048]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-08",
+        "name": "Örnek Güney Otopark Gölgeliği & Atölye (Sentetik)",
+        "building_type": "utility",
+        "gross_roof_area_m2": 1800,
+        "height_m": 9,
+        "slope_deg": 18.0,
+        "azimuth_deg": 170,
+        "obstacle_ratio": 0.09,
+        "shading_factor_3d": 0.08,
+        "structural_reserve_kg_m2": 48,
+        "lst_uhi_anomaly_c": 5.1,
+        "albedo": 0.22,
+        "ndvi_surroundings": 0.16,
+        "cooling_demand_intensity": 0.40,
+        "stormwater_zone_weight": 0.60,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0229, 41.1038], [29.0242, 41.1038], [29.0242, 41.1045], [29.0229, 41.1045], [29.0229, 41.1038]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-09",
+        "name": "Örnek Kule Arkası Gölgeli Sosyal Merkez (Sentetik)",
+        "building_type": "office",
+        "gross_roof_area_m2": 1650,
+        "height_m": 10,
+        "slope_deg": 3.0,
+        "azimuth_deg": 200,
+        "obstacle_ratio": 0.15,
+        "shading_factor_3d": 0.39,
+        "structural_reserve_kg_m2": 165,
+        "lst_uhi_anomaly_c": 5.9,
+        "albedo": 0.15,
+        "ndvi_surroundings": 0.12,
+        "cooling_demand_intensity": 1.15,
+        "stormwater_zone_weight": 0.94,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0230, 41.1053], [29.0240, 41.1053], [29.0240, 41.1060], [29.0230, 41.1060], [29.0230, 41.1053]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-10",
+        "name": "Örnek Çukur Havza Konferans Salonu (Sentetik)",
+        "building_type": "academic",
+        "gross_roof_area_m2": 1400,
+        "height_m": 11,
+        "slope_deg": 4.5,
+        "azimuth_deg": 265,
+        "obstacle_ratio": 0.17,
+        "shading_factor_3d": 0.36,
+        "structural_reserve_kg_m2": 155,
+        "lst_uhi_anomaly_c": 5.5,
+        "albedo": 0.17,
+        "ndvi_surroundings": 0.13,
+        "cooling_demand_intensity": 1.10,
+        "stormwater_zone_weight": 0.92,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0209, 41.1039], [29.0220, 41.1039], [29.0220, 41.1046], [29.0209, 41.1046], [29.0209, 41.1039]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-11",
+        "name": "Örnek Yurt ve Yaşam Bloğu C (Sentetik)",
+        "building_type": "office",
+        "gross_roof_area_m2": 2300,
+        "height_m": 21,
+        "slope_deg": 2.8,
+        "azimuth_deg": 172,
+        "obstacle_ratio": 0.19,
+        "shading_factor_3d": 0.10,
+        "structural_reserve_kg_m2": 160,
+        "lst_uhi_anomaly_c": 5.2,
+        "albedo": 0.15,
+        "ndvi_surroundings": 0.21,
+        "cooling_demand_intensity": 1.25,
+        "stormwater_zone_weight": 0.78,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0190, 41.1038], [29.0203, 41.1038], [29.0203, 41.1046], [29.0190, 41.1046], [29.0190, 41.1038]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-12",
+        "name": "Örnek Dik Kırma Çatılı Tarihi İdari Bina (Sentetik)",
+        "building_type": "heritage",
+        "gross_roof_area_m2": 1150,
+        "height_m": 14,
+        "slope_deg": 39.5,
+        "azimuth_deg": 335,
+        "obstacle_ratio": 0.28,
+        "shading_factor_3d": 0.31,
+        "structural_reserve_kg_m2": 22,
+        "lst_uhi_anomaly_c": 3.4,
+        "albedo": 0.24,
+        "ndvi_surroundings": 0.35,
+        "cooling_demand_intensity": 0.70,
+        "stormwater_zone_weight": 0.55,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0176, 41.1054], [29.0185, 41.1054], [29.0185, 41.1061], [29.0176, 41.1061], [29.0176, 41.1054]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-13",
+        "name": "Örnek Yoğun Tesisatlı ve Ağaç Gölgeli Ek Bina (Sentetik)",
+        "building_type": "utility",
+        "gross_roof_area_m2": 850,
+        "height_m": 8,
+        "slope_deg": 6.0,
+        "azimuth_deg": 310,
+        "obstacle_ratio": 0.44,
+        "shading_factor_3d": 0.53,
+        "structural_reserve_kg_m2": 95,
+        "lst_uhi_anomaly_c": 2.3,
+        "albedo": 0.21,
+        "ndvi_surroundings": 0.45,
+        "cooling_demand_intensity": 0.50,
+        "stormwater_zone_weight": 0.50,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0176, 41.1068], [29.0184, 41.1068], [29.0184, 41.1073], [29.0176, 41.1073], [29.0176, 41.1068]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "building_id": "SYN-BLD-14",
+        "name": "Örnek İnovasyon Kuluçka Merkezi (Sentetik)",
+        "building_type": "r_and_d",
+        "gross_roof_area_m2": 1750,
+        "height_m": 17,
+        "slope_deg": 2.2,
+        "azimuth_deg": 184,
+        "obstacle_ratio": 0.13,
+        "shading_factor_3d": 0.08,
+        "structural_reserve_kg_m2": 190,
+        "lst_uhi_anomaly_c": 5.7,
+        "albedo": 0.14,
+        "ndvi_surroundings": 0.17,
+        "cooling_demand_intensity": 1.35,
+        "stormwater_zone_weight": 0.84,
+        "is_synthetic": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[29.0248, 41.1037], [29.0260, 41.1037], [29.0260, 41.1044], [29.0248, 41.1044], [29.0248, 41.1037]]]
+      }
+    }
+  ]
+}
