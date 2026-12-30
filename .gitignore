@@ -16,3 +16,7 @@ ENV/
 Thumbs.db
 .vscode/
 .idea/
+
+# Local Official Competition Submission Forms (keep private from public scraping)
+submission/
+

@@ -92,16 +92,17 @@ class BioSolarTwinEngineTests(unittest.TestCase):
         port = server.server_address[1]
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
+        opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
         try:
-            with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/health", timeout=5) as r:
+            with opener.open(f"http://127.0.0.1:{port}/api/health", timeout=5) as r:
                 health = json.loads(r.read().decode("utf-8"))
                 self.assertEqual(health["status"], "ok")
-            with urllib.request.urlopen(
+            with opener.open(
                 f"http://127.0.0.1:{port}/api/optimize?budget=20000000", timeout=5
             ) as r:
                 opt = json.loads(r.read().decode("utf-8"))
                 self.assertLessEqual(opt["portfolio"]["total_capex_tl"], 20_000_000.0)
-            with urllib.request.urlopen(f"http://127.0.0.1:{port}/", timeout=5) as r:
+            with opener.open(f"http://127.0.0.1:{port}/", timeout=5) as r:
                 html = r.read().decode("utf-8")
                 self.assertIn("BioSolarTwin", html)
         finally:

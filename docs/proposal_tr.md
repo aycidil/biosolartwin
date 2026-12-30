@@ -90,6 +90,8 @@ Uydu termal anomalisi (LST) ile 3B fotogrametrik gölgeleme matrisini birleştir
 ### Veri Güvenliği, KVKK ve Ölçeklenebilirlik
 Platform yalnızca fiziksel bina çatısı geometrisi ve çevresel uydu katmanlarıyla çalışır; **kişisel veri (PII) işlemez** ve KVKK ile tam uyumludur. Modüler mikro-servis mimarisi PostGIS uzamsal indeksleme (R-Tree/GiST) ve Turkcell Egemen Bulut altyapısı üzerinde ilçe/il ölçeğinde yüz binlerce binaya yatay ölçeklenebilir.
 
+* **Açık Kaynak Kod Deposu ve Mimari Dokümantasyon:** https://github.com/aycidil/biosolartwin
+
 ---
 
 ## 6. Pazar Potansiyeli, Rekabet ve İş Modeli
